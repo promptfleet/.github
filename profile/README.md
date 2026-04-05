@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+website: https://www.promptfleet.ai/
+agents SDK: https://github.com/promptfleet/promptfleet-agents
+agents SDK docs: https://promptfleet.github.io/promptfleet-agents/
+UMAO specs: https://github.com/umao-spec/umao-spec
+
 <!--
 
 **Here are some ideas to get you started:**
